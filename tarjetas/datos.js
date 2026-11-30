@@ -186,7 +186,7 @@ window.HP_TARJETAS={
 "n": "Blas Pérez · Pink /8",
 "d": "2018 Panini Prizm World Cup · #217",
 "p": 100,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /8"
