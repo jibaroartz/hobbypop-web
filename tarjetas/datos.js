@@ -1549,7 +1549,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /5"
+"Numerada /5",
+"RC"
 ],
 "x": "Numerada: solo 5 copias en el mundo."
 },
