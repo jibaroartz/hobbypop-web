@@ -127,7 +127,7 @@ for k, (tt, dd) in SECCIONES.items():
 # Jibaro Sale: pagina /JibaroSale/ (archivos en tarjetas/). Solo se genera si mostrar_tarjetas es true
 if MTJ:
     escribir("JibaroSale/index.html", pagina("Cards en venta · Jibaro Sale | Hobby Pop",
-        "Colección de Jibaro: Prizm Mundial 2018 y 2026, Copa América 2024, Topps, Instant y sets completos. Arma tu carrito, envía tu pedido por WhatsApp y paga por Yappy: el primero que paga se lleva la pieza.",
+        "Colección de Jibaro: Prizm Mundial 2018 y 2026, Copa América 2024, Topps y sets completos. Arma tu carrito, envía tu pedido por WhatsApp y paga por Yappy: el primero que paga se lleva la pieza.",
         "/JibaroSale/", "JibaroSale", og=f"{DOMINIO}/tarjetas/og.jpg"))
     urls.append("/JibaroSale/")
 else:

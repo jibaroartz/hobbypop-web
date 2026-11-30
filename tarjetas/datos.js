@@ -11,22 +11,17 @@ window.HP_TARJETAS={
 [
 "r18",
 "2018 Prizm Mundial",
-"Panamá en su primer Mundial: paralelas, inserts y calificadas"
+"Panamá en su primer Mundial: paralelas e inserts"
 ],
 [
 "c24",
 "2024 Prizm Copa América",
-"Paralelas de Panamá, calificadas PSA y CGC"
+"Paralelas de Panamá: Zebra, Elephant, Pulsar y más"
 ],
 [
 "m26",
 "2026 Prizm Mundial",
 "Panamá rumbo al Mundial 2026: paralelas numeradas"
-],
-[
-"ins",
-"Panini Instant Copa América",
-"José Fajardo calificado PSA 9"
 ],
 [
 "var",
@@ -112,33 +107,6 @@ window.HP_TARJETAS={
 "First Print"
 ],
 "x": "Numerada: solo 75 copias en el mundo. Esta es la 01/75."
-},
-{
-"id": "R1",
-"c": "r18",
-"n": "Gabriel Gómez · Blue Shimmer 4/5",
-"d": "2018 Panini Prizm World Cup · #223 · PSA 10",
-"p": 500,
-"q": 1,
-"i": 2,
-"b": [
-"Numerada /5",
-"PSA 10"
-],
-"x": "Numerada: solo 5 copias en el mundo. Esta es la 4/5. Calificada PSA 10, ya viene encapsulada."
-},
-{
-"id": "R2",
-"c": "r18",
-"n": "Blas Pérez · Scorers Club",
-"d": "2018 Panini Prizm World Cup · #SC-14 · PSA 9",
-"p": 40,
-"q": 1,
-"i": 2,
-"b": [
-"PSA 9"
-],
-"x": "Calificada PSA 9, ya viene encapsulada."
 },
 {
 "id": "R3",
@@ -789,92 +757,6 @@ window.HP_TARJETAS={
 "224 Román Torres"
 ],
 "x": "Set completo de las 8 tarjetas de Panamá en la misma paralela. SSP: paralela de muy baja producción. Se vende completo, no por separado."
-},
-{
-"id": "C1",
-"c": "c24",
-"n": "Adalberto Carrasquilla · Orange Prizm 13/25",
-"d": "2024 Panini Prizm Copa América · #145 · PSA 10",
-"p": 125,
-"q": 1,
-"i": 2,
-"b": [
-"Numerada /25",
-"RC",
-"PSA 10"
-],
-"x": "Numerada: solo 25 copias en el mundo. Esta es la 13/25. Calificada PSA 10, ya viene encapsulada."
-},
-{
-"id": "C2",
-"c": "c24",
-"n": "Adalberto Carrasquilla · Purple Prizm 48/49",
-"d": "2024 Panini Prizm Copa América · #145 · PSA 10",
-"p": 100,
-"q": 1,
-"i": 2,
-"b": [
-"Numerada /49",
-"RC",
-"PSA 10"
-],
-"x": "Numerada: solo 49 copias en el mundo. Esta es la 48/49. Calificada PSA 10, ya viene encapsulada."
-},
-{
-"id": "C3",
-"c": "c24",
-"n": "Andrés Andrade · White Sparkle",
-"d": "2024 Panini Prizm Copa América · #143 · PSA 10",
-"p": 50,
-"q": 1,
-"i": 2,
-"b": [
-"RC",
-"PSA 10"
-],
-"x": "Calificada PSA 10, ya viene encapsulada."
-},
-{
-"id": "C4",
-"c": "c24",
-"n": "Andrés Andrade · Elephant Prizm",
-"d": "2024 Panini Prizm Copa América · #143 · PSA 10",
-"p": 50,
-"q": 1,
-"i": 2,
-"b": [
-"RC",
-"PSA 10"
-],
-"x": "Calificada PSA 10, ya viene encapsulada."
-},
-{
-"id": "C5",
-"c": "c24",
-"n": "Puma · Contendientes a la Copa · Orange Prizm 11/25",
-"d": "2024 Panini Prizm Copa América · #12 · PSA 10",
-"p": 100,
-"q": 1,
-"i": 2,
-"b": [
-"Numerada /25",
-"PSA 10"
-],
-"x": "Numerada: solo 25 copias en el mundo. Esta es la 11/25. Calificada PSA 10, ya viene encapsulada."
-},
-{
-"id": "C6",
-"c": "c24",
-"n": "Adalberto Carrasquilla · Pulsar",
-"d": "2024 Panini Prizm Copa América · #145 · CGC Pristine 10",
-"p": 60,
-"q": 1,
-"i": 2,
-"b": [
-"RC",
-"CGC 10 Pristine"
-],
-"x": "Calificada CGC Pristine 10, ya viene encapsulada."
 },
 {
 "id": "C7",
@@ -1670,48 +1552,6 @@ window.HP_TARJETAS={
 "Numerada /5"
 ],
 "x": "Numerada: solo 5 copias en el mundo."
-},
-{
-"id": "I1",
-"c": "ins",
-"n": "José Fajardo · Base 1/73",
-"d": "2024 Panini Instant Copa América · #19 · PSA 9",
-"p": 60,
-"q": 1,
-"i": 2,
-"b": [
-"Numerada /73",
-"PSA 9"
-],
-"x": "Numerada: solo 73 copias en el mundo. Esta es la 1/73. Calificada PSA 9, ya viene encapsulada."
-},
-{
-"id": "I2",
-"c": "ins",
-"n": "José Fajardo · Red 22/25",
-"d": "2024 Panini Instant Copa América · #19 · PSA 9",
-"p": 150,
-"q": 1,
-"i": 2,
-"b": [
-"Numerada /25",
-"PSA 9"
-],
-"x": "Numerada: solo 25 copias en el mundo. Esta es la 22/25. Calificada PSA 9, ya viene encapsulada."
-},
-{
-"id": "I3",
-"c": "ins",
-"n": "José Fajardo · Blue & Red 2/5",
-"d": "2024 Panini Instant Copa América · #19 · PSA 9",
-"p": 350,
-"q": 1,
-"i": 2,
-"b": [
-"Numerada /5",
-"PSA 9"
-],
-"x": "Numerada: solo 5 copias en el mundo. Esta es la 2/5. Calificada PSA 9, ya viene encapsulada."
 },
 {
 "id": "V1",
