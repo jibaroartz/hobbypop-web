@@ -800,6 +800,7 @@ window.HP_TARJETAS={
 "i": 2,
 "b": [
 "Numerada /25",
+"RC",
 "PSA 10"
 ],
 "x": "Numerada: solo 25 copias en el mundo. Esta es la 13/25. Calificada PSA 10, ya viene encapsulada."
@@ -814,6 +815,7 @@ window.HP_TARJETAS={
 "i": 2,
 "b": [
 "Numerada /49",
+"RC",
 "PSA 10"
 ],
 "x": "Numerada: solo 49 copias en el mundo. Esta es la 48/49. Calificada PSA 10, ya viene encapsulada."
@@ -827,6 +829,7 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
+"RC",
 "PSA 10"
 ],
 "x": "Calificada PSA 10, ya viene encapsulada."
@@ -840,6 +843,7 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
+"RC",
 "PSA 10"
 ],
 "x": "Calificada PSA 10, ya viene encapsulada."
@@ -867,6 +871,7 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
+"RC",
 "CGC 10 Pristine"
 ],
 "x": "Calificada CGC Pristine 10, ya viene encapsulada."
@@ -879,7 +884,9 @@ window.HP_TARJETAS={
 "p": 80,
 "q": 1,
 "i": 2,
-"b": [],
+"b": [
+"RC"
+],
 "x": ""
 },
 {
@@ -901,7 +908,9 @@ window.HP_TARJETAS={
 "p": 225,
 "q": 1,
 "i": 2,
-"b": [],
+"b": [
+"RC"
+],
 "x": ""
 },
 {
@@ -912,7 +921,9 @@ window.HP_TARJETAS={
 "p": 80,
 "q": 1,
 "i": 2,
-"b": [],
+"b": [
+"RC"
+],
 "x": ""
 },
 {
@@ -934,7 +945,9 @@ window.HP_TARJETAS={
 "p": 75,
 "q": 1,
 "i": 2,
-"b": [],
+"b": [
+"RC"
+],
 "x": ""
 },
 {
@@ -945,7 +958,9 @@ window.HP_TARJETAS={
 "p": 80,
 "q": 1,
 "i": 2,
-"b": [],
+"b": [
+"RC"
+],
 "x": ""
 },
 {
@@ -968,7 +983,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /10"
+"Numerada /10",
+"RC"
 ],
 "x": "Numerada: solo 10 copias en el mundo. Esta es la 10/10."
 },
@@ -981,7 +997,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /10"
+"Numerada /10",
+"RC"
 ],
 "x": "Numerada: solo 10 copias en el mundo. Esta es la 09/10."
 },
@@ -1456,7 +1473,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /50"
+"Numerada /50",
+"RC"
 ],
 "x": "Numerada: solo 50 copias en el mundo."
 },
@@ -1469,7 +1487,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /125"
+"Numerada /125",
+"RC"
 ],
 "x": "Numerada: solo 125 copias en el mundo."
 },
@@ -1482,7 +1501,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /180"
+"Numerada /180",
+"RC"
 ],
 "x": "Numerada: solo 180 copias en el mundo."
 },
@@ -1495,7 +1515,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /195"
+"Numerada /195",
+"RC"
 ],
 "x": "Numerada: solo 195 copias en el mundo."
 },
@@ -1521,7 +1542,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /18"
+"Numerada /18",
+"RC"
 ],
 "x": "Numerada: solo 18 copias en el mundo."
 },
@@ -1534,7 +1556,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /38"
+"Numerada /38",
+"RC"
 ],
 "x": "Numerada: solo 38 copias en el mundo."
 },
@@ -1547,7 +1570,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /45"
+"Numerada /45",
+"RC"
 ],
 "x": "Numerada: solo 45 copias en el mundo."
 },
@@ -1560,7 +1584,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /94"
+"Numerada /94",
+"RC"
 ],
 "x": "Numerada: solo 94 copias en el mundo."
 },
@@ -1573,7 +1598,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /99"
+"Numerada /99",
+"RC"
 ],
 "x": "Numerada: solo 99 copias en el mundo."
 },
@@ -1586,7 +1612,8 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
-"Numerada /215"
+"Numerada /215",
+"RC"
 ],
 "x": "Numerada: solo 215 copias en el mundo."
 },
@@ -1599,6 +1626,7 @@ window.HP_TARJETAS={
 "q": 1,
 "i": 2,
 "b": [
+"RC",
 "Case Hit"
 ],
 "x": ""
