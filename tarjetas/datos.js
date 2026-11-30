@@ -199,7 +199,7 @@ window.HP_TARJETAS={
 "n": "Blas Pérez · Gold Laser /15",
 "d": "2018 Panini Prizm World Cup · #217",
 "p": 100,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /15"
@@ -433,7 +433,7 @@ window.HP_TARJETAS={
 "n": "Jaime Penedo · Pink Laser 01/40",
 "d": "2018 Panini Prizm World Cup · #222",
 "p": 90,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /40",
@@ -1169,7 +1169,7 @@ window.HP_TARJETAS={
 "n": "José Fajardo 17/99",
 "d": "2026 Panini Prizm FIFA World Cup · #336",
 "p": 4,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /99",
@@ -1313,7 +1313,7 @@ window.HP_TARJETAS={
 "n": "Ismael Díaz · Case Hit",
 "d": "2026 Panini Prizm FIFA World Cup · #338",
 "p": 60,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Case Hit"
@@ -1546,7 +1546,7 @@ window.HP_TARJETAS={
 "n": "Cristian Martínez · Instant /5",
 "d": "Panini Instant FIFA World Cup 2026 · #106 · Player of the Match",
 "p": 500,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /5",
