@@ -1156,7 +1156,7 @@ window.HP_TARJETAS={
 "n": "José Fajardo /94",
 "d": "2026 Panini Prizm FIFA World Cup · #336",
 "p": 8,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /94"
