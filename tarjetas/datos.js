@@ -114,7 +114,7 @@ window.HP_TARJETAS={
 "n": "Jaime Penedo · National Landmarks",
 "d": "2018 Panini Prizm World Cup · National Landmarks · #NL-16",
 "p": 250,
-"q": 1,
+"q": 0,
 "i": 4,
 "b": [
 "Case Hit",
@@ -692,7 +692,7 @@ window.HP_TARJETAS={
 "n": "Set Red Prizm /149",
 "d": "2018 Panini Prizm World Cup · Set completo · 8 tarjetas · #217 – #224",
 "p": 90,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Set completo",
@@ -1597,7 +1597,7 @@ window.HP_TARJETAS={
 "n": "Michael Murillo /20",
 "d": "Panini Select Ligue 1 · #111 · Olympique de Marseille",
 "p": 25,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /20"
