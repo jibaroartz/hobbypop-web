@@ -1183,7 +1183,7 @@ window.HP_TARJETAS={
 "n": "José Fajardo /215",
 "d": "2026 Panini Prizm FIFA World Cup · #336",
 "p": 4,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /215"
@@ -1366,7 +1366,7 @@ window.HP_TARJETAS={
 "n": "José Luis Rodríguez /125",
 "d": "2026 Panini Prizm FIFA World Cup · #340",
 "p": 4,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /125",
@@ -1408,7 +1408,7 @@ window.HP_TARJETAS={
 "n": "Andrés Andrade /299",
 "d": "2026 Panini Prizm FIFA World Cup · #341",
 "p": 3,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /299"
@@ -1477,7 +1477,7 @@ window.HP_TARJETAS={
 "n": "Orlando Mosquera /99",
 "d": "2026 Panini Prizm FIFA World Cup · #342",
 "p": 5,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /99",
