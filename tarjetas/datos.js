@@ -1222,7 +1222,7 @@ window.HP_TARJETAS={
 "n": "Aníbal Godoy /61",
 "d": "2026 Panini Prizm FIFA World Cup · #337",
 "p": 12,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "Numerada /61"
@@ -1505,7 +1505,7 @@ window.HP_TARJETAS={
 "n": "Orlando Mosquera · Case Hit",
 "d": "2026 Panini Prizm FIFA World Cup · #342",
 "p": 70,
-"q": 1,
+"q": 0,
 "i": 2,
 "b": [
 "RC",
